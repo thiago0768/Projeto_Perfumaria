@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumaria Luxo | Landing Page</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="dark-theme">
+
+  <!-- Botão flutuante para alternar tema -->
+  <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Alternar Tema">
+    <i class="fas fa-moon" id="themeIcon"></i>
+  </button>
+
+  <!-- Container principal Canvas 3D -->
+  <div id="canvas3d-container" class="canvas-3d-container"></div>
+
+  <!-- Cabeçalho com o Título com Efeito Cortado -->
+  <header class="header">
+    <h1 class="title">
+      <a href="#" class="link">
+        <span class="link--top">Perfumaria Seu Nome</span>
+        <span class="link--bottom">Perfumaria Seu Nome</span>
+      </a>
+    </h1>
+  </header>
+
+  <!-- Slider de Imagens -->
+  <section class="slider-container">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slide"><img src="imagens/perfume1.jpg" alt="Perfume 1"></div>
+      <div class="slide"><img src="imagens/perfume2.jpg" alt="Perfume 2"></div>
+      <div class="slide"><img src="imagens/perfume3.jpg" alt="Perfume 3"></div>
+      <div class="slide"><img src="imagens/perfume4.jpg" alt="Perfume 4"></div>
+    </div>
+  </section>
+
+  <!-- Seção Principal de Produtos -->
+  <main class="cards-section">
+    <h2>Nossa Coleção</h2>
+    <div class="cards-grid">
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Essência Real</h3>
+          <p class="perfume-price">R$ 149,99</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Elegance Noir</h3>
+          <p class="perfume-price">R$ 349,99</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Flor de Lótus</h3>
+          <p class="perfume-price">R$ 209,99</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Velvet Gold</h3>
+          <p class="perfume-price">R$ 449,99</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Ocean Breeze</h3>
+          <p class="perfume-price">R$ 189,00</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 6 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Citrus Gold</h3>
+          <p class="perfume-price">R$ 275,00</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 7 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Midnight Secret</h3>
+          <p class="perfume-price">R$ 380,00</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+      <!-- Card 8 -->
+      <div class="card">
+        <div class="card-content">
+          <h3 class="perfume-name">Rose Absolute</h3>
+          <p class="perfume-price">R$ 299,99</p>
+          <button class="buy-btn">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="https://wa.me/5500000000000" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Atendimento via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <p>&copy; 2026 Perfumaria Seu Nome. Todos os direitos reservados.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/vida.em.menos" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@thiago75s" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      <a href="https://github.com/thiago0768" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/SEU_USUARIO_AQUI" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </footer>
+
+  <!-- Widget VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
